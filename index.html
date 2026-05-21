@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Тьютор по программированию</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📘 AI Тьютор по программированию</h1>
+            <p>Реши задачу — получи разбор от нейросети (OpenRouter)</p>
+        </header>
+
+        <div class="nav-row">
+            <button id="prev-btn" class="btn-small">◀ Назад</button>
+            <span id="task-counter">Задача 1 из 8</span>
+            <button id="next-btn" class="btn-small">Вперёд ▶</button>
+        </div>
+
+        <div class="task-card">
+            <h2>📌 Задача</h2>
+            <div id="task-text"></div>
+        </div>
+
+        <div class="editor-card">
+            <label for="code-input">✏️ Ваш код (JavaScript):</label>
+            <textarea id="code-input" rows="12" placeholder="Напишите решение здесь..."></textarea>
+        </div>
+
+        <div class="buttons">
+            <button id="check-btn">🧠 Проверить</button>
+            <button id="hint-btn">💡 Подсказка</button>
+            <button id="reset-btn">🗑️ Очистить</button>
+        </div>
+
+        <div class="result-card">
+            <div id="tutorStatus" class="tutor-status-bar">🧷 привет! 👋</div>
+            <div class="clip-character" id="clipCharacter">
+                <svg class="clip-body" viewBox="0 0 80 120" fill="none">
+                    <path d="M55 5 C55 5, 70 5, 70 20 L70 95 C70 112, 55 115, 40 115 C25 115, 10 112, 10 95 L10 40 C10 25, 18 22, 25 22 C32 22, 40 25, 40 40 L40 80 C40 92, 35 95, 28 95 C21 95, 15 92, 15 80 L15 50"
+                          stroke="currentColor" stroke-width="6" stroke-linecap="round" fill="none"
+                          class="clip-wire"/>
+                </svg>
+                <div class="clip-eyes">
+                    <div class="clip-eye left"><div class="pupil" id="pupilLeft"></div></div>
+                    <div class="clip-eye right"><div class="pupil" id="pupilRight"></div></div>
+                </div>
+                <div id="clipMouth" class="clip-mouth smile"></div>
+            </div>
+            <div class="speech-bubble">
+                <div id="ai-feedback" class="feedback-box">
+                    Привет! Я — Скрепка. Напиши код и нажми «Проверить» 😊
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="ai-tutor.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
